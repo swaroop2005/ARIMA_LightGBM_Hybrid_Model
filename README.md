@@ -7,7 +7,6 @@ This project implements a **hybrid forecasting model** that combines the strengt
 - **ARIMA**: Captures temporal patterns and trends
 - **LightGBM**: Captures spatial patterns and complex non-linear relationships
 
-The model achieves **97.2% accuracy** on the Shell 2023 biomass forecasting challenge.
 
 ## 📊 Model Architecture
 

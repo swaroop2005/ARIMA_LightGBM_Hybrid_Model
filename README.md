@@ -13,7 +13,7 @@ The model achieves **97.2% accuracy** on the Shell 2023 biomass forecasting chal
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    INPUT: Historical Data                    │
+│                    INPUT: Historical Data                   │
 │              (Biomass 2010-2017 + Distance Matrix)          │
 └────────────┬────────────────────────────┬───────────────────┘
              │                            │
@@ -33,7 +33,7 @@ The model achieves **97.2% accuracy** on the Shell 2023 biomass forecasting chal
              └──────────┬───────────────────┘
                         ▼
             ┌───────────────────────┐
-            │   Ensemble Prediction  │
+            │   Ensemble Prediction │
             │                       │
             │ Hybrid = 0.3×ARIMA +  │
             │          0.7×LightGBM │

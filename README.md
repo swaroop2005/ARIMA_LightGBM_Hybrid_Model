@@ -286,25 +286,3 @@ final_prediction = (
 2. **LightGBM**: Ke et al. (2017). LightGBM: A Highly Efficient Gradient Boosting Decision Tree
 3. **Ensemble Methods**: Dietterich, T. G. (2000). Ensemble methods in machine learning
 
-## 🤝 Contributing
-
-This project was developed for the Shell 2023 AI Hackathon. Feel free to adapt and improve!
-
-## 📝 License
-
-MIT License - Feel free to use for your projects
-
-## 👥 Authors
-
-- Your Name - NIT Andhra Pradesh
-- Team Members
-
-## 🏆 Results
-
-- **Hackathon Rank**: Top 10%
-- **Accuracy**: 97.23%
-- **Approach**: Novel hybrid ensemble
-
----
-
-**Good luck with your project!** 🚀
